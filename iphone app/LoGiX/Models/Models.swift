@@ -153,6 +153,7 @@ struct FixtureModel: Identifiable, Hashable {
         FixtureModel(id: "snowflake91", name: "91 Pixel Snowflake", fixedCount: 91, hasIcon: true),
         FixtureModel(id: "arches4x24", name: "4 Arches (24 px each)", fixedCount: 96, hasIcon: true),
         FixtureModel(id: "tree81", name: "81 Pixel Light Tree", fixedCount: 81, hasIcon: true),
+        FixtureModel(id: "weeping200", name: "200 Pixel Weeping Tree", fixedCount: 200, hasIcon: true),
     ]
 
     static func named(_ id: String?) -> FixtureModel {

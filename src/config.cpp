@@ -113,13 +113,15 @@ bool validColorOrder(const String &o) {
 }
 
 bool validModel(const String &m) {
-  return m == "custom" || m == "string" || m == "snowflake91" || m == "arches4x24" || m == "tree81";
+  return m == "custom" || m == "string" || m == "snowflake91" || m == "arches4x24" || m == "tree81" ||
+         m == "weeping200";
 }
 
 uint16_t modelFixedCount(const String &m) {
   if (m == "snowflake91") return 91;
   if (m == "arches4x24") return 96;  // 4 arches x 24 pixels
   if (m == "tree81") return 81;
+  if (m == "weeping200") return 200;
   return 0;
 }
 
